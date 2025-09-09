@@ -15,7 +15,7 @@
     "@atproto/common": "^0.4.0",
     "@atproto/lexicon": "^0.4.0",
     "@atproto/xrpc-server": "^0.6.0",
-    "@skyware/jetstream": "^0.2.0",
+    "@skyware/jetstream": "0.2.0",
     "better-sqlite3": "^10.1.0",
     "cors": "^2.8.5",
     "express": "^4.19.2",
